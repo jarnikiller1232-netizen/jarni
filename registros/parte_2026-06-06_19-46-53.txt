@@ -1,0 +1,27 @@
+--- PARTE NUMÉRICO GENERADO EL 2026-06-06 19:46:53 ---
+
+NOVEDADES FIJAS:
+- Reingreso A/T: 1
+- Becados: 10
+
+LISTADO DE NOVEDADES CONSOLIDADAS:
+- Sin novedades en los cursos.
+
+--- TOTALES POR CURSO ---
+Fila 3 ALFA: 21
+Fila 3 BRAVO: 21
+Fila 3 AB: 7
+Fila 2 ALFA: 27
+Fila 2 BRAVO: 26
+Fila 1 ALFA: 30
+Fila 1 BRAVO: 28
+Fila 1 CHARLIE: 27
+Fila 1 DELTA: 30
+Fila 1 ECHO: 27
+Fila 4 ALFA: 20
+Fila 4 BRAVO: 20
+Fila 4 AB: 6
+
+TOTAL FILA GENERAL: 290
+TOTAL NOVEDADES (Fijos + Consolidadas): 11
+CÁLCULO CONTROL: 290
